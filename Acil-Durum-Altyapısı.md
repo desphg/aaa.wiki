@@ -1,0 +1,1 @@
+Acil durum sistemleri ve bu sistemlerin birbirleri ile entegre çalışmaları için gerekli olan altyapı sistemidir.
